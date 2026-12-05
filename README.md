@@ -125,7 +125,7 @@ ora
 │ Model:     mistralai/devstral-2512:free                │
 │ Safety:    FULL                                         │
 │ Project:   Node.js/JavaScript, TypeScript              │
-│ Directory: C:\Users\lucas\my-project                   │
+│ Directory: C:\Users\user\my-project                   │
 └─────────────────────────────────────────────────────────┘
 
 ┌─ Status Indicators ─────────────────────────────────────┐
